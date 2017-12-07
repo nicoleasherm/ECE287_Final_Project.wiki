@@ -6,7 +6,7 @@ Our final project for ECE 287 is a Tic Tac Toe game written in VHDL and suited f
 
 ### Design 
 
-Code and block diagram contained on separate pages. 
+Code and block diagram contained on separate pages. Top level block diagram screenshots begin with a complete screenshot covering the entire schematic, followed by zoomed in pictures to see detail of each block. The VGA controller code is in a separate page and the image generator code is also in a separate page. 
 
 ### Contributions
 
