@@ -8,6 +8,8 @@ Our final project for ECE 287 is a Tic Tac Toe game written in VHDL and suited f
 
 Code and block diagram contained on separate pages. Top level block diagram screenshots begin with a complete screenshot covering the entire schematic, followed by zoomed in pictures to see detail of each block. The VGA controller code is in a separate page and the image generator code is also in a separate page. 
 
+As shown in the code, the VGA controller code uses a mux (this code was borrowed from our resource), while the image generator code uses mainly if statements to generate our grid, squares, switches, and buttons. The vast majority of the image generator code was written completely by us (which is highlighted in the code). 
+
 ### Contributions
 
 We, Nicole Sherman and Emma Ostrowski, created this project. As partners, we worked on the entire project together. We made sure our schedules aligned so we were able to work on the project together, meeting outside of scheduled lab time. Our ideas came together to produce the final project. We worked through every error together to find solutions. 
