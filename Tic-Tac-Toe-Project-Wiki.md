@@ -20,19 +20,18 @@ In terms of duties performed, Nicole physically typed the majority of the code. 
 
 Emma researched how to design the code and found out online how to fix the problems that we had encountered while doing so. 
 
-And together, we collaborated and were able to explain parts of the code to each other when one of us found something confusing or troubling.  
+And together, we collaborated and were able to explain parts of the code to each other when one of us found something confusing or troubling. We each put as much time and effort into this project as we could, which was just about equal for both of us. 
 
 
 ### Known Issues (if any)
 
-**Issues**: Highlight any known issues you may have or bugs that you were unable to resolve 
-If a switch for player 1 is equal to ‘1’ you can override the same box if the same switch for player 2 is equal to ‘1’, but not the other way around. We do not want this to happen. A solution for this could possibly be to put each of the players in separate processes therefore having them run simultaneously instead of player two after player one, or we could also find a way to store the information when player one has already had the box occupied so player two would no longer be able to override the box. 
+**Issues**: 
+1. If a switch for player 1 is equal to ‘1’ you can override the same box if the same switch for player 2 is equal to ‘1’, but not the other way around. We do not want this to happen. 
 
-**Possible Solutions:** For each of the issues, try to identify a possible solution
-May be linked to the use of a single process so perhaps using more than one process so that the processes run parallel to each other will stop this problem
+**Possible Solutions:** 
+1. A solution for this could possibly be to put each of the players in separate processes therefore having them run simultaneously instead of player two after player one. Or, we could also find a way to store the information in a signal or variable when player one has already had the box occupied so that player two would no longer be able to override the box. 
 
-
-## Intellectual Property
+### Intellectual Property
 
 IP: What is your IP in all of your code? Highlight the code that you have written from scratch
 Merits: Identify code/help you received from another student in the class. Mention the student's first and last name. 
